@@ -6,6 +6,8 @@
 
 **CEO of Vitam · Healthtech founder · Chile**
 
+**Professional contact:** [a.bustos@vitam.tech](mailto:a.bustos@vitam.tech) · [LinkedIn](https://www.linkedin.com/in/alexis-esteban-bustos-garcia-71698097/)
+
 I’ve led Vitam for about a decade, overseeing a medical center and the development of technology for healthcare teams. In parallel, I’ve spent **five years managing occupational health services for multinational companies and building solutions for those operations**. Working across both settings has taught me the difference between what looks good in a demo and what a team can use every day.
 
 ## From operations to product strategy
