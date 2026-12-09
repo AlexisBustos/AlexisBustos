@@ -6,6 +6,8 @@
 
 **CEO de Vitam · Fundador en healthtech · Chile**
 
+**Contacto profesional:** [a.bustos@vitam.tech](mailto:a.bustos@vitam.tech) · [LinkedIn](https://www.linkedin.com/in/alexis-esteban-bustos-garcia-71698097/)
+
 Llevo cerca de una década liderando Vitam, donde dirijo un centro médico y el desarrollo de tecnología para equipos de salud. En paralelo, desde hace **cinco años gestiono salud ocupacional para empresas multinacionales y desarrollo soluciones para esa operación**. Trabajar en ambos frentes me ha enseñado a distinguir entre lo que se ve bien en una demostración y lo que un equipo puede usar todos los días.
 
 ## De la operación a la estrategia de producto
