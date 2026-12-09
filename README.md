@@ -1,6 +1,6 @@
 **Español** · [Read in English →](README.en.md)
 
-![Alexis Bustos García, CEO de Vitam y fundador en healthtech](assets/perfil-pixel.png)
+![Alexis Bustos García, CEO de Vitam y fundador en healthtech](assets/perfil-pixel-fino.png)
 
 # Alexis Bustos García
 
